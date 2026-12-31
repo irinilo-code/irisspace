@@ -1,86 +1,140 @@
+
 <!DOCTYPE html>
-<html>
-    <head>
-       
-        <title>irinilo's.space</title>
-       
-        
-        <link rel="stylesheet" href="style.css">
-<style>
-   h1{
-       background-image: url(eternal sunshine of the spotless mind🌼.jpg)
-   }
-</style>
- <!-- Header -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>irinilo's.space</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        h1 {
+            background-image: url("eternal sunshine of the spotless mind🌼.jpg");
+            background-size: cover;
+            background-position: center;
+            padding: 50px;
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border: 2px solid #ddd;
+        }
+
+        .gallery img:hover {
+            opacity: 0.8;
+        }
+
+        .gallery-box {
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Header -->
 <header class="header">
-<h1>Irinilo's Space</h1>
-<p>リラックマ</p>
+    <h1>Irinilo's Space</h1>
+    <p>リラックマ</p>
 </header>
 
 <!-- Navigation -->
 <nav class="navigation">
-<a href="#">homepage</a>
-<a href="#">all about rilakkuma</a>
-<a href="#">links</a>
-<a href="#">gallery</a>
-<a href="#">shrines</a>
-<a href="#">personal site</a>
+    <a href="#">homepage</a>
+    <a href="#">all about rilakkuma</a>
+    <a href="#">links</a>
+    <a href="#">gallery</a>
+    <a href="#">shrines</a>
+    <a href="#">personal site</a>
 </nav>
 
 <!-- Main content -->
 <main class="content">
 
-<aside class="sidebar">
-<div class="side-image">
-Featured Image
-</div>
+    <aside class="sidebar">
 
-<h3>Update Log</h3>
-<p>10:34 PM 6/21/2023</p>
-<p>9:33 PM 6/21/2023</p>
-<p>6:03 PM 6/21/2023</p>
-</aside>
+        <div class="side-image">
+        </div>
 
-<section class="main-content">
-<div class="welcome-box">
-<h2>Rilakkuma's Fansite</h2>
-<p>
-Rilakkuma's Fansite is a website made
-to cherish and show appreciation for
-the cute and cuddly characters.
-</p>
-</div>
+        <h3>Update Log</h3>
+        <p>10:34 PM 6/21/2023</p>
+        <p>9:33 PM 6/21/2023</p>
+        <p>6:03 PM 6/21/2023</p>
 
-<div class="info-box">
-<h2>Who is Rilakkuma?</h2>
-<p>
-Rilakkuma is a popular Japanese
-character that has captured the hearts
-of many around the world.
-</p>
-</div>
+    </aside>
 
-<div class="news-box">
-<h2>Rilanews</h2>
-<p>May 25th, 2023</p>
-<p>Welcome to my website!</p>
-</div>
-</section>
+    <section class="main-content">
+
+        <div class="welcome-box">
+            <h2>Rilakkuma's Fansite</h2>
+            <p>
+                Rilakkuma's Fansite is a website made
+                to cherish and show appreciation for
+                the cute and cuddly characters.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h2>Who is Rilakkuma?</h2>
+            <p>
+                Rilakkuma is a popular Japanese
+                character that has captured the hearts
+                of many around the world.
+            </p>
+        </div>
+
+        <div class="news-box">
+            <h2>Rilanews</h2>
+            <p>May 25th, 2023</p>
+            <p>Welcome to my website!</p>
+        </div>
+
+        <!-- Image Gallery -->
+        <div class="gallery-box">
+            <h2>My Gallery ♡</h2>
+
+            <div class="gallery">
+
+                <img
+                    src="eternal sunshine of the spotless mind🌼.jpg"
+                    alt="Eternal Sunshine of the Spotless Mind"
+                >
+
+                <img
+                    src="download (4).jpg"
+                    alt="Three friends at the beach"
+                >
+
+                <img
+                    src="download (3).jpg"
+                    alt="Black and white manga illustration"
+                >
+
+                <img
+                    src="No se, Amor - Ataquemos.jpg"
+                    alt="No sé, Amor"
+                >
+
+            </div>
+        </div>
+
+    </section>
 
 </main>
-</div>
-</div>
 
-
-
-
-
-
-   
-   
-
-      
-    
-
-   
+</body>
 </html>
+
